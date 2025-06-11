@@ -41,20 +41,21 @@ All the configuration can be done in file `application.properties` that will be 
 
 #### LLM Server
 
-*llm.url*: The API base URL. Defaults to Ollama;
-*llm.key*: API Key when required
-*llm.system-message*: A system message to be used with all LLM chat
-*llm.model*: Default model selected when the app opens
-*llm.timeout*: A timeout for connecting to the server
+**llm.url**: The API base URL. Defaults to Ollama;
+**llm.key**: API Key when required
+**llm.system-message**: A system message to be used with all LLM chat
+**llm.model**: Default model selected when the app opens
+**llm.timeout**: A timeout for connecting to the server
 
 #### App 
 
-*app.history-file*: The path to a file to save the history. If omitted then history is not stored
-*app.always-on-top*: A boolean property when true will make the app not minimize by default when losing the focus.
+**app.history-file**: The path to a file to save the history. If omitted then history is not stored
+**app.always-on-top**: A boolean property when true will make the app not minimize by default when losing the focus.
 
 #### MCP 
-*mcp.servers.{MCP Server Name}.commands*: comma separated command to run the mcp server
+**mcp.servers.{MCP Server Name}.commands**: comma separated command to run the mcp server
 
+### Using Environment Variables
 
 You can also use environment variables. Before starting the JAR set environment variable by making it all upper case and replace . (dots) by undercore. For example:
 
@@ -79,11 +80,11 @@ quarkus.log.category."dev.langchain4j".level=TRACE
 As mentioned, multiple tools are available for use and they are organized under categories. Once a tool is enabled, then the application acquire features that go beyond chatting, be responsible to what you enable during chat! These are the Tools categories:
 
 
-*Date and Time*: Gives the current date and time information to the LLM
-*Files*: Will allow the LLM to read, search and write files
-*Execute*: Allow the LLM to execute ANY COMMAND or your computer or run Python scripts.
-*Web*: Tools to search the WEB and/or open web pages to read information.
-*Graphics*: Make the LLM able to interact with Graphic elements inside LLM FX. 
+* **Date and Time**: Gives the current date and time information to the LLM
+* **Files**: Will allow the LLM to read, search and write files
+* **Execute**: Allow the LLM to execute ANY COMMAND or your computer or run Python scripts.
+* **Web**: Tools to search the WEB and/or open web pages to read information.
+* **Graphics**: Make the LLM able to interact with Graphic elements inside LLM FX. 
 
 ### Graphics Tools
 
