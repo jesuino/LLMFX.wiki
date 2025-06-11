@@ -41,19 +41,19 @@ All the configuration can be done in file `application.properties` that will be 
 
 #### LLM Server
 
-**llm.url**: The API base URL. Defaults to Ollama;
-**llm.key**: API Key when required
-**llm.system-message**: A system message to be used with all LLM chat
-**llm.model**: Default model selected when the app opens
-**llm.timeout**: A timeout for connecting to the server
+* **llm.url**: The API base URL. Defaults to Ollama;
+* **llm.key**: API Key when required
+* **llm.system-message**: A system message to be used with all LLM chat
+* **llm.model**: Default model selected when the app opens
+* **llm.timeout**: A timeout for connecting to the server
 
 #### App 
 
-**app.history-file**: The path to a file to save the history. If omitted then history is not stored
-**app.always-on-top**: A boolean property when true will make the app not minimize by default when losing the focus.
+* **app.history-file**: The path to a file to save the history. If omitted then history is not stored
+* **app.always-on-top**: A boolean property when true will make the app not minimize by default when losing the focus.
 
 #### MCP 
-**mcp.servers.{MCP Server Name}.commands**: comma separated command to run the mcp server
+* **mcp.servers.{MCP Server Name}.commands**: comma separated command to run the mcp server
 
 ### Using Environment Variables
 
