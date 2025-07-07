@@ -46,6 +46,8 @@ All the configuration can be done in file `application.properties` that will be 
 * **llm.system-message**: A system message to be used with all LLM chat
 * **llm.model**: Default model selected when the app opens
 * **llm.timeout**: A timeout for connecting to the server
+* **llm.log-requests**: If true then all requests made by LLM FX will be logged
+* **llm.log-responses**: If true then all responses from the LLM Server will be logged
 
 #### App 
 
